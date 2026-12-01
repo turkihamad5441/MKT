@@ -1,114 +1,172 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0820">
-<title>DLX — Download from all platforms</title>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&family=Segoe+UI:wght@400;700;800;900&display=swap" rel="stylesheet">
-
-<!-- ========================================== -->
-<!-- 1. لغة التصميم (CSS) -->
-<!-- ========================================== -->
+<title>DLX | حمّل من كل المنصات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#00d4ff;--secondary:#a855f7;--accent:#f59e0b;--bg1:#0b0820;--bg2:#241b52;--bg3:#0f0c29;--text:#fff;--muted:#8b8bb0;--card:rgba(255,255,255,.055);--border:rgba(255,255,255,.1);--radius:18px}
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent; transition: font-family 0.3s;}
-html[dir="rtl"] *{font-family:'Tajawal', Tahoma, sans-serif;}
-html[dir="ltr"] *{font-family:'Segoe UI', Tahoma, sans-serif;}
-html{scroll-behavior:smooth}
-body{min-height:100vh;color:var(--text);background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));background-attachment:fixed;overflow-x:hidden}
-body::before,body::after{content:'';position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;z-index:-1;pointer-events:none}
-body::before{width:380px;height:380px;background:var(--primary);top:-100px;right:-80px;animation:float 14s ease-in-out infinite}
-body::after{width:420px;height:420px;background:var(--secondary);bottom:-120px;left:-100px;animation:float 18s ease-in-out infinite reverse}
-@keyframes float{50%{transform:translateY(-40px) translateX(20px)}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border:none;border-radius:12px;cursor:pointer;font-size:15px;font-weight:800;color:#fff;font-family:inherit;background:linear-gradient(135deg,var(--primary),var(--secondary));transition:.25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px var(--primary)}
-.btn:active{transform:scale(.97)}
-.btn.ghost{background:rgba(255,255,255,.08);border:1px solid var(--border)}
-.btn.gold{background:linear-gradient(135deg,var(--accent),#ef4444)}
-.btn.block{width:100%}
-.btn:disabled{opacity:.55;cursor:not-allowed;transform:none!important}
-input{width:100%;padding:13px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.35);color:#fff;font-size:15px;outline:none;font-family:inherit;transition:.25s}
-input::placeholder{color:#6b6b8a}
-input:focus{border-color:var(--primary);background:rgba(0,0,0,.5);box-shadow:0 0 0 3px rgba(0,212,255,.15)}
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.logo{font-size:44px;font-weight:900;letter-spacing:5px;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;background-clip:text;color:transparent}
+:root{--primary:#00d4ff;--secondary:#a855f7;--accent:#f59e0b;--bg1:#0b0820;--bg2:#241b52;--bg3:#0f0c29;--text:#fff;--muted:#a5a2c7;--card:rgba(255,255,255,.055);--border:rgba(255,255,255,.12);--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}body{min-height:100vh;color:var(--text);font-family:'Tajawal',Tahoma,sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));background-attachment:fixed;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(95px);opacity:.28}
+body:before{width:380px;height:380px;background:var(--primary);top:-120px;right:-100px}
+body:after{width:420px;height:420px;background:var(--secondary);bottom:-150px;left:-120px}
+button,input{font:inherit}button{cursor:pointer}
+.container{width:min(1100px,calc(100% - 32px));margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;color:#fff;font-weight:800;background:linear-gradient(135deg,var(--primary),var(--secondary));transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 9px 28px #00d4ff30}.btn:active{transform:scale(.98)}.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.btn.ghost{background:#ffffff12;border:1px solid var(--border)}.btn.gold{background:linear-gradient(135deg,var(--accent),#ef4444)}.btn.block{width:100%}
+.logo,.dash-logo{font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{font-size:34px}.dash-logo{font-size:25px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 18px;backdrop-filter:blur(14px)}
 .hidden{display:none!important}
-.spin{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spinner .7s linear infinite;vertical-align:-3px}
-@keyframes spinner{to{transform:rotate(360deg)}}
-.badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:11.5px;font-weight:800}
-.badge.free{background:rgba(255,255,255,.13)}
-.badge.pro{background:linear-gradient(90deg,var(--accent),#ef4444)}
-.badge.admin{background:linear-gradient(90deg,var(--primary),var(--secondary))}
-#toastWrap{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;width:calc(100% - 32px);max-width:380px;pointer-events:none}
-.toast{padding:13px 18px;border-radius:12px;font-size:14px;font-weight:600;backdrop-filter:blur(14px);background:rgba(15,12,41,.95);border:1px solid var(--border);box-shadow:0 10px 30px rgba(0,0,0,.4);animation:slideIn .3s ease;pointer-events:auto}
-.toast.ok{border-color:rgba(34,197,94,.5);background:rgba(34,197,94,.14)}
-.toast.err{border-color:rgba(239,68,68,.5);background:rgba(239,68,68,.14)}
-.toast.info{border-color:rgba(0,212,255,.5);background:rgba(0,212,255,.12)}
-@keyframes slideIn{from{opacity:0;transform:translateY(-20px)}}
-#landing{padding:0 16px 60px}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;max-width:1100px;margin:0 auto}
-.nav .logo{font-size:28px;letter-spacing:3px}
-.nav-links{display:flex;gap:20px;align-items:center}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--primary)}
-@media(max-width:640px){.nav-links a:not(.btn){display:none}}
-.hero{max-width:900px;margin:40px auto 80px;text-align:center;padding:0 20px}
-.hero h1{font-size:clamp(32px,7vw,58px);font-weight:900;line-height:1.15;margin-bottom:18px}
-.hero h1 .grad{background:linear-gradient(90deg,var(--primary),var(--secondary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:clamp(15px,2.5vw,18px);color:var(--muted);line-height:1.7;margin-bottom:30px;max-width:600px;margin-left:auto;margin-right:auto}
-.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.section{max-width:1100px;margin:0 auto 70px;padding:0 20px}
-.section-title{text-align:center;font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:12px}
-.section-sub{text-align:center;color:var(--muted);margin-bottom:40px;font-size:15px}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.feature{padding:26px 20px;text-align:center}
-.feature:hover{transform:translateY(-4px);border-color:rgba(0,212,255,.35)}
-.feature .ico{font-size:38px;margin-bottom:14px;display:block}
-.feature h4{font-size:17px;margin-bottom:8px}
-.feature p{color:var(--muted);font-size:13.5px;line-height:1.7}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.step{padding:24px 20px;position:relative}
-.step .num{position:absolute;top:-14px;right:20px;width:36px;height:36px;background:linear-gradient(135deg,var(--primary),var(--secondary));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px}
-html[dir="ltr"] .step .num{right:auto; left:20px;}
-.step h4{margin:12px 0 8px;font-size:16px}
-.step p{color:var(--muted);font-size:13.5px;line-height:1.6}
-.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:760px;margin:0 auto}
-.price-card{padding:30px 24px;position:relative}
-.price-card.pro{border-color:rgba(0,212,255,.4);background:linear-gradient(135deg,rgba(0,212,255,.08),rgba(168,85,247,.08))}
-.price-card h3{font-size:19px;margin-bottom:6px}
-.price-card .amt{font-size:36px;font-weight:900;margin-bottom:4px}
-.price-card .amt small{font-size:14px;color:var(--muted);font-weight:400}
-.price-card ul{list-style:none;margin:20px 0;line-height:2.1;font-size:14px;color:#c0c0d8}
-.price-card li::before{content:'✓ ';color:#22c55e;font-weight:900;margin-left:6px}
-html[dir="rtl"] .price-card li::before{margin-left:0; margin-right:6px;}
-.price-card .ribbon{position:absolute;top:-10px;left:20px;padding:5px 12px;background:linear-gradient(135deg,var(--accent),#ef4444);border-radius:20px;font-size:11px;font-weight:800}
-html[dir="rtl"] .price-card .ribbon{left:auto; right:20px;}
-.faq-item{border-bottom:1px solid var(--border);padding:18px 0;cursor:pointer}
-.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px}
-.faq-q .arrow{transition:transform .25s}
-.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
-.faq-a{color:var(--muted);font-size:14px;line-height:1.8;max-height:0;overflow:hidden;transition:max-height .3s ease;padding-top:0}
-.faq-item.open .faq-a{max-height:300px;padding-top:12px}
-.site-footer{max-width:1100px;margin:60px auto 0;padding:30px 20px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:13px}
-.site-footer a{color:var(--primary);text-decoration:none;margin:0 8px;cursor:pointer}
-#authModal{position:fixed;inset:0;background:rgba(5,5,20,.85);backdrop-filter:blur(6px);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
-#authModal.open{display:flex;animation:fadeIn .2s}
-@keyframes fadeIn{from{opacity:0}}
-.modal-box{width:100%;max-width:420px;background:linear-gradient(135deg,#1a1535,#0f0c29);border:1px solid var(--border);border-radius:22px;padding:26px 22px;position:relative;animation:popIn .3s ease}
-@keyframes popIn{from{transform:scale(.9);opacity:0}}
-.modal-close{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.08);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center}
-html[dir="rtl"] .modal-close{right:auto; left:14px;}
-.tabs{display:flex;gap:6px;background:rgba(0,0,0,.3);padding:5px;border-radius:12px;margin-bottom:20px}
-.tab{flex:1;padding:10px;border:none;background:transparent;color:var(--muted);cursor:pointer;border-radius:8px;font-family:inherit;font-weight:700;font-size:14px;transition:.25s}
-.tab.active{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff}
-.helper{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
-.helper a{color:var(--primary);cursor:pointer;font-weight:600}
-#dashboard{display:none;padding:16px;max-width:640px;margin:0 auto}
-.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 4px;margin-bottom:16px;gap:8px}
-.user-info{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
-.avatar{width:38px;height:38px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px}
-.user-info .email{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:160px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.nav-links{display:flex;align-items:center;gap:20px}.nav-links a{color:var(--muted);text-decoration:none;font-weight:700}
+.hero{text-align:center;padding:68px 12px 82px}.hero h1{font-size:clamp(32px,7vw,58px);line-height:1.2;font-weight:900;margin-bottom:16px}.grad{background:linear-gradient(90deg,var(--primary),var(--secondary),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto 25px;color:var(--muted);font-size:17px;line-height:1.8}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.section{margin:0 auto 70px}.section-title{text-align:center;font-size:clamp(25px,4vw,35px);margin-bottom:10px}.section-sub{text-align:center;color:var(--muted);margin-bottom:30px}
+.features,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.feature,.step{text-align:center;padding:25px 18px}.feature .ico{font-size:36px;display:block;margin-bottom:12px}.feature h3,.step h3{margin-bottom:8px}.feature p,.step p{color:var(--muted);line-height:1.7;font-size:14px}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;max-width:760px;margin:auto}.price-card h3{font-size:20px}.amt{font-size:36px;font-weight:900;margin:12px 0}.amt small{font-size:14px;color:var(--muted)}.price-card ul{list-style:none;color:#d0cde5;line-height:2.1;margin:18px 0}.price-card li:before{content:"✓ ";color:#22c55e;font-weight:900}.price-card.pro{border-color:#00d4ff70;background:linear-gradient(135deg,#00d4ff12,#a855f712)}
+.faq-item{padding:17px 0;border-bottom:1px solid var(--border);cursor:pointer}.faq-q{display:flex;justify-content:space-between;font-weight:800}.faq-a{max-height:0;overflow:hidden;color:var(--muted);line-height:1.8;transition:max-height .25s,padding .25s}.faq-item.open .faq-a{max-height:180px;padding-top:10px}
+footer{text-align:center;border-top:1px solid var(--border);padding:28px 12px 40px;color:var(--muted);font-size:14px}footer a{color:var(--primary);margin:0 8px;cursor:pointer;text-decoration:none}
+#toastWrap{position:fixed;top:15px;left:50%;transform:translateX(-50%);width:min(380px,calc(100% - 28px));z-index:3000;display:grid;gap:8px;pointer-events:none}.toast{padding:13px 16px;border-radius:12px;background:#171333f2;border:1px solid var(--border);box-shadow:0 8px 28px #0005;pointer-events:auto}.toast.ok{border-color:#22c55e88}.toast.err{border-color:#ef444488}.toast.info{border-color:#00d4ff88}
+.modal{position:fixed;inset:0;z-index:2000;background:#050514df;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-box{position:relative;width:min(430px,100%);max-height:90vh;overflow:auto;background:linear-gradient(135deg,#1a1535,#0f0c29);border:1px solid var(--border);border-radius:22px;padding:25px 21px}.modal-close{position:absolute;top:12px;left:12px;width:34px;height:34px;border:0;border-radius:50%;background:#ffffff15;color:#fff;font-size:18px}
+.tabs{display:flex;gap:6px;padding:5px;background:#0005;border-radius:12px;margin:18px 0}.tab{flex:1;padding:10px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-weight:800}.tab.active{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff}
+.field{width:100%;padding:13px 14px;margin-bottom:10px;border:1px solid var(--border);border-radius:12px;background:#0005;color:#fff;outline:none}.field:focus{border-color:var(--primary)}.helper{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}.text-link{color:var(--primary);cursor:pointer}
+#dashboard{display:none;padding:20px 0 60px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.user-info{display:flex;align-items:center;gap:9px;min-width:0}.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--secondary));font-weight:900;flex-shrink:0}.email{max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:13px}.badge{display:inline-block;padding:3px 10px;border-radius:20px;background:#ffffff20;font-size:11px;font-weight:900}.badge.pro{background:linear-gradient(90deg,var(--accent),#ef4444)}.badge.admin{background:linear-gradient(90deg,var(--primary),var(--secondary))}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}.stat{text-align:center;padding:14px 8px}.stat .num{font-size:23px;color:var(--primary);font-weight:900}.stat .lbl{font-size:12px;color:var(--muted)}
+.dl-row{display:flex;gap:8px}.dl-row .field{margin:0;min-width:0}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.chip{border:1px solid var(--border);border-radius:30px;padding:7px 12px;background:#ffffff0d;color:#fff}.chip.active{background:linear-gradient(135deg,var(--primary),var(--secondary))}
+.history-item,.user-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;background:#ffffff09;margin-top:8px;font-size:13px}.history-url{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:18px;font-size:14px}
+.admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.admin-card{text-align:center;padding:13px;border-radius:12px;background:#a855f712;border:1px solid #a855f744}.admin-card strong{display:block;color:var(--secondary);font-size:23px}
+.legal-box{width:min(620px,100%);max-height:80vh;overflow:auto}.legal-box h3{color:var(--primary);margin-bottom:14px}.legal-box p{color:var(--muted);line-height:1.9;margin-bottom:10px}
+.spinner{width:16px;height:16px;border:2px solid #ffffff55;border-top-color:#fff;border-radius:50%;display:inline-block;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:650px){.nav-links a{display:none}.hero{padding:50px 5px 65px}.topbar{flex-wrap:wrap}.email{max-width:135px}.dl-row{flex-direction:column}.dl-row .btn{width:100%}.stat-row{gap:6px}.stat .num{font-size:20px}}
+</style>
+</head>
+<body>
+<div id="toastWrap" aria-live="polite"></div>
+
+<main id="landing">
+  <header class="container nav">
+    <div class="logo">DLX</div>
+    <nav class="nav-links">
+      <a href="#features" data-t="navFeatures">المميزات</a><a href="#pricing" data-t="navPricing">الأسعار</a><a href="#faq" data-t="navFaq">الأسئلة</a>
+      <button class="btn ghost" id="langBtn">English</button>
+      <button class="btn" id="loginOpen" data-t="login">تسجيل الدخول</button>
+    </nav>
+  </header>
+
+  <section class="container hero">
+    <h1 data-html="heroTitle">حمّل أي فيديو من <span class="grad">كل المنصات</span> بضغطة واحدة</h1>
+    <p data-t="heroDesc">أداة سهلة لتنزيل المحتوى المتاح للعامة من المنصات المدعومة، مع تجربة بسيطة وسريعة.</p>
+    <div class="hero-actions"><button class="btn" id="signupOpen" data-t="startFree">ابدأ مجانًا 🚀</button><a class="btn ghost" href="#features" style="text-decoration:none" data-t="explore">اكتشف المميزات</a></div>
+  </section>
+
+  <section class="container section" id="features">
+    <h2 class="section-title" data-t="featuresTitle">لماذا DLX؟</h2><p class="section-sub" data-t="featuresSub">كل ما تحتاجه في مكان واحد</p>
+    <div class="features">
+      <article class="card feature"><span class="ico">⚡</span><h3 data-t="fast">تجربة سريعة</h3><p data-t="fastDesc">واجهة واضحة وخطوات بسيطة.</p></article>
+      <article class="card feature"><span class="ico">🌐</span><h3 data-t="platforms">منصات متعددة</h3><p data-t="platformsDesc">اختر المنصة والصق رابط المحتوى.</p></article>
+      <article class="card feature"><span class="ico">🔒</span><h3 data-t="privacy">خصوصية أفضل</h3><p data-t="privacyDesc">لا تضع كلمات مرور حساباتك الاجتماعية في الموقع.</p></article>
+      <article class="card feature"><span class="ico">📱</span><h3 data-t="mobile">مناسب للجوال</h3><p data-t="mobileDesc">تصميم متجاوب مع الشاشات الصغيرة.</p></article>
+      <article class="card feature"><span class="ico">🎁</span><h3 data-t="free">خطة مجانية</h3><p data-t="freeDesc">خمسة طلبات يوميًا حسب إعدادات الخادم.</p></article>
+      <article class="card feature"><span class="ico">📊</span><h3 data-t="dashboard">لوحة تحكم</h3><p data-t="dashboardDesc">تابع استخدامك وسجل طلباتك.</p></article>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title" data-t="howTitle">كيف يعمل؟</h2><p class="section-sub" data-t="howSub">ثلاث خطوات</p>
+    <div class="steps">
+      <article class="card step"><h3>1. <span data-t="step1">أنشئ حسابك</span></h3><p data-t="step1Desc">سجّل ببريدك الإلكتروني وفعّل الحساب.</p></article>
+      <article class="card step"><h3>2. <span data-t="step2">الصق الرابط</span></h3><p data-t="step2Desc">استخدم رابطًا عامًا تملك حق استخدامه.</p></article>
+      <article class="card step"><h3>3. <span data-t="step3">ابدأ الطلب</span></h3><p data-t="step3Desc">يعالج الخادم الرابط إذا كانت المنصة مدعومة.</p></article>
+    </div>
+  </section>
+
+  <section class="container section" id="pricing">
+    <h2 class="section-title" data-t="pricingTitle">خطط الاشتراك</h2><p class="section-sub" data-t="pricingSub">ابدأ مجانًا</p>
+    <div class="pricing">
+      <article class="card price-card"><h3 data-t="freePlan">مجاني</h3><div class="amt">0 <small data-t="sar">ر.س</small></div><ul><li data-t="fiveDaily">5 طلبات يوميًا</li><li data-t="historyFeature">سجل الطلبات</li><li data-t="basicSupport">دعم أساسي</li></ul><button class="btn ghost block" id="freeSignup" data-t="startNow">ابدأ الآن</button></article>
+      <article class="card price-card pro"><h3>⭐ Pro</h3><div class="amt">9 <small data-t="perMonth">ر.س / شهريًا</small></div><ul><li data-t="moreQuota">حد استخدام أعلى حسب الخطة</li><li data-t="priority">أولوية الدعم</li><li data-t="early">ميزات إضافية</li></ul><button class="btn gold block" id="proSignup" data-t="subscribe">اشترك</button></article>
+    </div>
+  </section>
+
+  <section class="container section" id="faq">
+    <h2 class="section-title" data-t="faqTitle">الأسئلة الشائعة</h2><p class="section-sub" data-t="faqSub">إجابات سريعة</p>
+    <div class="card">
+      <div class="faq-item"><div class="faq-q"><span data-t="q1">هل الخدمة مجانية؟</span><span>▾</span></div><div class="faq-a" data-t="a1">تتوفر خطة مجانية بحد يومي يحدده الخادم.</div></div>
+      <div class="faq-item"><div class="faq-q"><span data-t="q2">هل كل الروابط تعمل؟</span><span>▾</span></div><div class="faq-a" data-t="a2">يعتمد ذلك على دعم الخادم للمنصة وإتاحة المحتوى.</div></div>
+      <div class="faq-item"><div class="faq-q"><span data-t="q3">هل أحتاج تفعيل البريد؟</span><span>▾</span></div><div class="faq-a" data-t="a3">نعم، إذا كان التحقق من البريد مفعّلًا في Firebase.</div></div>
+    </div>
+  </section>
+  <footer><p><a id="termsLink" data-t="terms">شروط الاستخدام</a> · <a id="privacyLink" data-t="privacyPolicy">سياسة الخصوصية</a></p><p style="margin-top:10px">© 2026 DLX</p></footer>
+</main>
+
+<section id="dashboard" class="container">
+  <header class="topbar"><div class="dash-logo">DLX</div><div class="user-info"><div class="avatar" id="avatar">؟</div><div><div class="email" id="userEmail">...</div><span class="badge" id="planBadge">FREE</span></div></div><button class="btn ghost" id="logoutBtn" data-t="logout">خروج</button></header>
+  <div class="stat-row">
+    <div class="card stat"><div class="num" id="quotaStat">—</div><div class="lbl" data-t="remaining">المتبقي اليوم</div></div>
+    <div class="card stat"><div class="num" id="totalStat">—</div><div class="lbl" data-t="total">الإجمالي</div></div>
+    <div class="card stat"><div class="num" id="planStat">—</div><div class="lbl" data-t="plan">الخطة</div></div>
+  </div>
+  <article class="card">
+    <h3 style="color:var(--primary);margin-bottom:13px" data-t="downloadTitle">🎯 تنزيل محتوى</h3>
+    <div class="dl-row"><input class="field" id="linkInput" type="url" inputmode="url" placeholder="الصق رابط المحتوى هنا..." aria-label="رابط المحتوى"><button class="btn" id="downloadBtn" data-t="download">تحميل</button></div>
+    <div class="chips" id="platformChips">
+      <button class="chip" type="button">🎵 TikTok</button><button class="chip" type="button">📷 Instagram</button><button class="chip" type="button">▶️ YouTube</button><button class="chip" type="button">𝕏 X</button><button class="chip" type="button">👥 Facebook</button><button class="chip" type="button">👻 Snapchat</button>
+    </div>
+    <p style="color:var(--muted);font-size:12px;margin-top:12px" data-t="rightsNote">استخدم الخدمة للمحتوى الذي تملك حق تنزيله فقط.</p>
+  </article>
+  <article class="card hidden" id="upgradeCard" style="margin-top:14px"><h3 style="color:var(--accent);margin-bottom:8px">⭐ Pro</h3><p style="color:var(--muted);margin-bottom:12px" data-t="upgradeText">ارفع حد الاستخدام عبر الاشتراك.</p><button class="btn gold" id="upgradeBtn" data-t="upgrade">ترقية الخطة</button></article>
+  <article class="card" style="margin-top:14px"><h3 style="color:var(--primary)" data-t="historyTitle">📜 سجل الطلبات</h3><div id="historyList" class="empty" data-t="noHistory">لا يوجد سجل بعد</div></article>
+  <article class="card hidden" id="adminPanel" style="margin-top:14px"><h3 style="color:var(--secondary)" data-t="adminTitle">👑 لوحة الإدارة</h3><div class="admin-grid"><div class="admin-card"><strong id="adminTotal">—</strong><span data-t="users">المستخدمون</span></div><div class="admin-card"><strong id="adminPro">—</strong><span>Pro/Admin</span></div><div class="admin-card"><strong id="adminFree">—</strong><span data-t="freeUsers">مجاني</span></div></div><div id="adminUsers"></div></article>
+</section>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-label="تسجيل الحساب">
+  <div class="modal-box"><button class="modal-close" id="closeAuth" aria-label="إغلاق">×</button><div class="logo" style="text-align:center">DLX</div>
+    <div class="tabs"><button class="tab active" id="loginTab" data-t="login">دخول</button><button class="tab" id="signupTab" data-t="signup">حساب جديد</button></div>
+    <form id="authForm"><input class="field" id="emailInput" type="email" autocomplete="email" required placeholder="البريد الإلكتروني"><input class="field" id="passwordInput" type="password" autocomplete="current-password" minlength="6" required placeholder="كلمة المرور (6 أحرف على الأقل)"><button class="btn block" id="authSubmit" type="submit" data-t="login">دخول</button></form>
+    <div class="helper"><span class="text-link" id="forgotPassword" data-t="forgot">نسيت كلمة المرور؟</span></div>
+  </div>
+</div>
+
+<div class="modal" id="legalModal"><div class="modal-box legal-box"><button class="modal-close" id="closeLegal">×</button><div id="legalContent"></div></div></div>
+
+<!-- Firebase compat SDK. Keep your project's public web config here. -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+'use strict';
+
+/* إعدادات الواجهة */
+const CONFIG = {
+  firebase: {
+    apiKey: "AIzaSyC7H7KjQ8YR9w9BwA81zHFKGVOuI_1TF00",
+    authDomain: "dlx-site.firebaseapp.com",
+    projectId: "dlx-site",
+    storageBucket: "dlx-site.firebasestorage.app",
+    messagingSenderId: "180324992877",
+    appId: "1:180324992877:web:c4f7dc5bafe4525d3f3c64"
+  },
+  adminEmail: "turkihamad15243@gmail.com",
+  freeDailyLimit: 5,
+  /* ضع هنا مسار خادمك أنت، وليس مفتاح Cobalt أو أي مفتاح سري.
+     يجب أن يستقبل POST JSON { "url": "..." } ويرجع JSON { "url": "رابط_النتيجة" } */
+  downloadEndpoint: "/api/download",
+  paymentUrl: ""
+};
+
+const I18N = {
+  ar:{
+    navFeatures:"المميزات",navPricing:"الأسعار",navFaq:"الأسئلة",login:"تسجيل الدخول",heroTitle:'حمّل أي فيديو من <span class="grad">كل المنصات</span> بضغطة واحدة',heroDesc:"أداة سهلة لتنزيل المحتوى المتاح للعامة من المنصات المدعومة، مع تجربة بسيطة وسريعة.",startFree:"ابدأ مجانًا 🚀",explore:"اكتشف المميزات",
+    featuresTitle:"لماذا DLX؟",featuresSub:"كل ما تحتاجه في مكان واحد",fast:"تجربة سريعة",fastDesc:"واجهة واضحة وخطوات بسيطة.",platforms:"منصات متعددة",platformsDesc:"اختر المنصة والصق رابط المحتوى.",privacy:"خصوصية أفضل",privacyDesc:"لا تضع كلمات مرور حساباتك الاجتماعية في الموقع.",mobile:"مناسب للجوال",mobileDesc:"تصميم متجاوب مع الشاشات الصغيرة.",free:"خطة مجانية",freeDesc:"خمسة طلبات يوميًا حسب إعدادات الخادم.",dashboard:"لوحة تحكم",dashboardDesc:"تابع استخدامك وسجل طلباتك.",
+    howTitle:"كيف يعمل؟",howSub:"ثلاث خطوات",step1:"أنشئ حسابك",step1Desc:"سجّل ببريدك الإلكتروني وفعّل الحساب.",step2:"الصق الرابط",step2Desc:"استخدم رابطًا عامًا تملك حق استخدامه.",step3:"ابدأ الطلب",step3Desc:"يعالج الخادم الرابط إذا كانت المنصة مدعومة.",
+    pricingTitle:"خطط الاشتراك",pricingSub:"ابدأ مجانًا",freePlan:"مجاني",sar:"ر.س",fiveDaily:"5 طلبات يوميًا",historyFeature:"سجل الطلبات",basicSupport:"دعم أساسي",startNow:"ابدأ الآن",perMonth:"ر.س / شهريًا",moreQuota:"حد استخدام أعلى حسب الخطة",priority:"أولوية الدعم",early:"ميزات إضافية",subscribe:"اشترك",
+    faqTitle:"الأسئلة الشائعة",faqSub:"إجابات سريعة",q1:"هل الخدمة مجانية؟",a1:"تتوفر خطة مجانية بحد يومي يحدده الخادم.",q2:"هل كل الروابط تعمل؟",a2:"يعتمد ذلك على دعم الخادم للمنصة وإتاحة المحتوى.",q3:"هل أحتاج تفعيل البريد؟",a3:"نعم، إذا كان التحقق من البريد مفعّلًا في Firebase.",
+    terms:"شروط الاستخدام",privacyPolicy:"سياسة الخصوصية",logout:"خروج",remaining:"المتبقي اليوم",total:"الإجمالي",plan:"الخطة",downloadTitle:"🎯 تنزيل محتوى",downloap;max-width:160px}
 .dash-logo{font-size:26px;font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
 .stat{padding:14px 12px;text-align:center}
