@@ -311,6 +311,190 @@ input:focus{border-color:var(--primary);background:rgba(0,0,0,.5);box-shadow:0 0
 .legal-box{max-width:600px;max-height:80vh;overflow-y:auto;background:linear-gradient(135deg,#1a1535,#0f0c29);border:1px solid var(--border);border-radius:22px;padding:28px 22px;position:relative}
 .legal-box h3{margin-bottom:16px;font-size:20px;color:var(--primary)}
 .legal-box p{color:var(--muted);font-size:13.5px;line-height:1.9;margin-bottom:12px}
+</style>
+</head>
+<body>
+
+<div id="toastWrap"></div>
+
+<div id="landing">
+  <nav class="nav">
+    <div class="logo">DLX</div>
+    <div class="nav-links">
+      <a href="#features">المميزات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#faq">الأسئلة</a>
+      <button class="btn" onclick="openAuth('login')">تسجيل الدخول</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>حمّل أي فيديو من <span class="grad">كل المنصات</span> بضغطة واحدة</h1>
+    <p>أسرع أداة عربية لتنزيل الفيديوهات من TikTok وInstagram وYouTube وX وFacebook وSnapchat — مجانًا وبدون إعلانات.</p>
+    <div class="hero-actions">
+      <button class="btn" style="padding:15px 28px;font-size:16px" onclick="openAuth('signup')">ابدأ مجانًا 🚀</button>
+      <a href="#features" class="btn ghost" style="padding:15px 28px;font-size:16px;text-decoration:none">اكتشف المميزات</a>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <h2 class="section-title">لماذا DLX؟</h2>
+    <p class="section-sub">كل ما تحتاجه في مكان واحد</p>
+    <div class="features">
+      <div class="card feature"><span class="ico">⚡</span><h4>سرعة فائقة</h4><p>تنزيل مباشر بدون انتظار أو إعلانات.</p></div>
+      <div class="card feature"><span class="ico">🎯</span><h4>كل المنصات</h4><p>TikTok، Instagram، YouTube، X، Facebook، Snapchat.</p></div>
+      <div class="card feature"><span class="ico">🔒</span><h4>آمن وخصوصي</h4><p>حسابك محمي بتشفير Firebase.</p></div>
+      <div class="card feature"><span class="ico">📱</span><h4>من الجوال</h4><p>تصميم متكامل يعمل بسلاسة على الجوال.</p></div>
+      <div class="card feature"><span class="ico">🎁</span><h4>مجاني للبدء</h4><p>5 تنزيلات يوميًا مجانًا.</p></div>
+      <div class="card feature"><span class="ico">👑</span><h4>لوحة تحكم</h4><p>تاريخ تنزيلاتك، إحصائيات، وإدارة حسابك.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">كيف يعمل؟</h2>
+    <p class="section-sub">ثلاث خطوات فقط</p>
+    <div class="steps">
+      <div class="card step"><span class="num">1</span><h4>سجّل حسابك</h4><p>بإيميلك — نرسل لك رابط تحقق.</p></div>
+      <div class="card step"><span class="num">2</span><h4>الصق الرابط</h4><p>انسخ رابط الفيديو من أي منصة.</p></div>
+      <div class="card step"><span class="num">3</span><h4>حمّل مباشرة</h4><p>احصل على الفيديو بجودة عالية.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <h2 class="section-title">خطط الاشتراك</h2>
+    <p class="section-sub">ابدأ مجانًا وترقَّى وقت ما تحتاج</p>
+    <div class="pricing">
+      <div class="card price-card">
+        <h3>مجاني</h3>
+        <div class="amt">0 <small>ر.س</small></div>
+        <ul><li>5 تنزيلات يوميًا</li><li>كل المنصات</li><li>تاريخ التنزيلات</li><li>دعم بالبريد</li></ul>
+        <button class="btn ghost block" onclick="openAuth('signup')">ابدأ الآن</button>
+      </div>
+      <div class="card price-card pro">
+        <span class="ribbon">الأكثر شيوعًا</span>
+        <h3>⭐ Pro</h3>
+        <div class="amt">9 <small>ر.س / شهريًا</small></div>
+        <ul><li>تنزيلات غير محدودة</li><li>سرعة أعلى</li><li>بدون إعلانات</li><li>دعم أولوية</li><li>ميزات مبكرة</li></ul>
+        <button class="btn gold block" onclick="openAuth('signup')">اشترك الآن</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2 class="section-title">الأسئلة الشائعة</h2>
+    <p class="section-sub">كل ما تريد معرفته</p>
+    <div class="card" style="padding:8px 20px">
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>هل الموقع مجاني فعلاً؟</span><span class="arrow">▾</span></div>
+        <div class="faq-a">نعم! الخطة المجانية تتيح 5 تنزيلات يوميًا مجانًا.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>ما المنصات المدعومة؟</span><span class="arrow">▾</span></div>
+        <div class="faq-a">TikTok، Instagram، YouTube، X، Facebook، Snapchat، وأكثر من 20 منصة.</div>
+      </div>
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-q"><span>كيف أتحقق من حسابي؟</span><span class="arrow">▾</span></div>
+        <div class="faq-a">عند التسجيل نرسل رابطًا إلى بريدك. افتحه لتفعيل الحساب.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p style="margin-bottom:10px">
+      <a onclick="openLegal('terms')">شروط الاستخدام</a> · 
+      <a onclick="openLegal('privacy')">سياسة الخصوصية</a>
+    </p>
+    <p>© 2026 DLX — جميع الحقوق محفوظة</p>
+  </footer>
+</div>
+
+<div id="authModal">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeAuth()">✕</button>
+    <div style="text-align:center;margin-bottom:20px"><div class="logo" style="font-size:32px">DLX</div></div>
+    <div class="tabs">
+      <button class="tab active" id="tabLogin" onclick="setMode('login')">دخول</button>
+      <button class="tab" id="tabSignup" onclick="setMode('signup')">حساب جديد</button>
+    </div>
+    <input type="email" id="authEmail" placeholder="البريد الإلكتروني" style="margin-bottom:10px">
+    <input type="password" id="authPass" placeholder="كلمة المرور (6 أحرف على الأقل)" style="margin-bottom:10px">
+    <button class="btn block" id="authSubmit" onclick="submitAuth()">دخول</button>
+    <div class="helper"><a onclick="resetPassword()">نسيت كلمة المرور؟</a></div>
+  </div>
+</div>
+
+<div id="dashboard">
+  <div class="topbar">
+    <div class="dash-logo">DLX</div>
+    <div class="user-info">
+      <div class="avatar" id="userAvatar">?</div>
+      <div style="min-width:0">
+        <div class="email" id="userEmail">...</div>
+        <span class="badge free" id="planBadge">FREE</span>
+      </div>
+    </div>
+    <button class="btn ghost" style="padding:8px 14px;font-size:12px" onclick="logout()">خروج</button>
+  </div>
+
+  <div class="stat-row">
+    <div class="card stat"><div class="num" id="statQuota">—</div><div class="lbl">متبقي اليوم</div></div>
+    <div class="card stat"><div class="num" id="statTotal">—</div><div class="lbl">إجمالي</div></div>
+    <div class="card stat"><div class="num" id="statPlan">—</div><div class="lbl">الخطة</div></div>
+  </div>
+
+  <div class="card">
+    <h3 style="font-size:16px;margin-bottom:12px;color:var(--primary)">🎯 حمّل فيديو</h3>
+    <div class="dl-row">
+      <input type="url" id="linkInput" placeholder="الصق رابط الفيديو هنا..." style="margin:0">
+      <button class="btn" style="padding:13px 20px;width:auto" id="dlBtn" onclick="handleDownload()">تحميل</button>
+    </div>
+    <div class="chips">
+      <button class="chip" onclick="pickPlatform(this)">🎵 TikTok</button>
+      <button class="chip" onclick="pickPlatform(this)">📷 Instagram</button>
+      <button class="chip" onclick="pickPlatform(this)">▶️ YouTube</button>
+      <button class="chip" onclick="pickPlatform(this)">🐦 X</button>
+      <button class="chip" onclick="pickPlatform(this)">👥 Facebook</button>
+      <button class="chip" onclick="pickPlatform(this)">👻 Snapchat</button>
+    </div>
+  </div>
+
+  <div class="card hidden" id="upgradeCard">
+    <h3 style="font-size:16px;margin-bottom:8px;color:var(--accent)">⭐ ترقَّ إلى Pro</h3>
+    <p style="color:var(--muted);font-size:13.5px;line-height:1.8;margin-bottom:14px">تنزيلات غير محدودة • سرعة أعلى • بدون إعلانات</p>
+    <button class="btn gold block" onclick="goPremium()">اشترك بـ 9 ر.س / شهر</button>
+  </div>
+
+  <div class="card history">
+    <h3 style="font-size:16px;margin-bottom:10px;color:var(--primary)">📜 آخر التنزيلات</h3>
+    <div id="historyList"><div class="empty">لا يوجد سجل بعد</div></div>
+  </div>
+
+  <div class="card hidden" id="adminPanel">
+    <h3 style="font-size:16px;margin-bottom:4px;color:var(--secondary)">👑 لوحة الأدمن</h3>
+    <div class="admin-grid">
+      <div class=
+.chip{padding:8px 14px;border-radius:20px;font-size:12.5px;cursor:pointer;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);transition:.25s;font-family:inherit;color:#fff}
+.chip:hover{background:rgba(0,212,255,.22);border-color:var(--primary)}
+.chip.active{background:linear-gradient(135deg,var(--primary),var(--secondary));border-color:transparent}
+.dl-row{display:flex;gap:8px;margin-bottom:8px}
+.dl-row input{margin:0}
+.history{margin-top:14px}
+.history-item{padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px}
+.history-item .url{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.history-item .time{color:#5a5a7a;font-size:11px;flex-shrink:0}
+.empty{text-align:center;color:var(--muted);font-size:13px;padding:20px 0}
+.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:14px 0}
+.admin-card{padding:16px;text-align:center;background:rgba(168,85,247,.08);border:1px solid rgba(168,85,247,.25);border-radius:14px}
+.admin-card .num{font-size:24px;font-weight:900;color:var(--secondary)}
+.admin-card .lbl{font-size:11.5px;color:var(--muted);margin-top:2px}
+.user-list{max-height:300px;overflow-y:auto;margin-top:10px}
+.user-row{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04);margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;gap:8px}
+.user-row .em{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.legal-modal{position:fixed;inset:0;background:rgba(5,5,20,.9);backdrop-filter:blur(6px);z-index:1100;display:none;align-items:center;justify-content:center;padding:20px}
+.legal-modal.open{display:flex;animation:fadeIn .2s}
+.legal-box{max-width:600px;max-height:80vh;overflow-y:auto;background:linear-gradient(135deg,#1a1535,#0f0c29);border:1px solid var(--border);border-radius:22px;padding:28px 22px;position:relative}
+.legal-box h3{margin-bottom:16px;font-size:20px;color:var(--primary)}
+.legal-box p{color:var(--muted);font-size:13.5px;line-height:1.9;margin-bottom:12px}
 #otpScreen{text-align:center}
 #otpScreen input{text-align:center;font-size:26px;letter-spacing:10px;font-weight:900;padding:18px;margin:16px 0}
 </style>
