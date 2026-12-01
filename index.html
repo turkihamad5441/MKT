@@ -166,6 +166,104 @@ const I18N = {
     howTitle:"كيف يعمل؟",howSub:"ثلاث خطوات",step1:"أنشئ حسابك",step1Desc:"سجّل ببريدك الإلكتروني وفعّل الحساب.",step2:"الصق الرابط",step2Desc:"استخدم رابطًا عامًا تملك حق استخدامه.",step3:"ابدأ الطلب",step3Desc:"يعالج الخادم الرابط إذا كانت المنصة مدعومة.",
     pricingTitle:"خطط الاشتراك",pricingSub:"ابدأ مجانًا",freePlan:"مجاني",sar:"ر.س",fiveDaily:"5 طلبات يوميًا",historyFeature:"سجل الطلبات",basicSupport:"دعم أساسي",startNow:"ابدأ الآن",perMonth:"ر.س / شهريًا",moreQuota:"حد استخدام أعلى حسب الخطة",priority:"أولوية الدعم",early:"ميزات إضافية",subscribe:"اشترك",
     faqTitle:"الأسئلة الشائعة",faqSub:"إجابات سريعة",q1:"هل الخدمة مجانية؟",a1:"تتوفر خطة مجانية بحد يومي يحدده الخادم.",q2:"هل كل الروابط تعمل؟",a2:"يعتمد ذلك على دعم الخادم للمنصة وإتاحة المحتوى.",q3:"هل أحتاج تفعيل البريد؟",a3:"نعم، إذا كان التحقق من البريد مفعّلًا في Firebase.",
+    terms:"شروط الاستخدام",privacyPolicy:"سياسة الخصوصية",logout:"خروج",remaining:"المتبقي اليوم",total:"الإجمالي",plan:"الخطة",downloadTitle:"🎯 تنزيل محتوى",downlo<p data-t="platformsDesc">اختر المنصة والصق رابط المحتوى.</p></article>
+      <article class="card feature"><span class="ico">🔒</span><h3 data-t="privacy">خصوصية أفضل</h3><p data-t="privacyDesc">لا تضع كلمات مرور حساباتك الاجتماعية في الموقع.</p></article>
+      <article class="card feature"><span class="ico">📱</span><h3 data-t="mobile">مناسب للجوال</h3><p data-t="mobileDesc">تصميم متجاوب مع الشاشات الصغيرة.</p></article>
+      <article class="card feature"><span class="ico">🎁</span><h3 data-t="free">خطة مجانية</h3><p data-t="freeDesc">خمسة طلبات يوميًا حسب إعدادات الخادم.</p></article>
+      <article class="card feature"><span class="ico">📊</span><h3 data-t="dashboard">لوحة تحكم</h3><p data-t="dashboardDesc">تابع استخدامك وسجل طلباتك.</p></article>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title" data-t="howTitle">كيف يعمل؟</h2><p class="section-sub" data-t="howSub">ثلاث خطوات</p>
+    <div class="steps">
+      <article class="card step"><h3>1. <span data-t="step1">أنشئ حسابك</span></h3><p data-t="step1Desc">سجّل ببريدك الإلكتروني وفعّل الحساب.</p></article>
+      <article class="card step"><h3>2. <span data-t="step2">الصق الرابط</span></h3><p data-t="step2Desc">استخدم رابطًا عامًا تملك حق استخدامه.</p></article>
+      <article class="card step"><h3>3. <span data-t="step3">ابدأ الطلب</span></h3><p data-t="step3Desc">يعالج الخادم الرابط إذا كانت المنصة مدعومة.</p></article>
+    </div>
+  </section>
+
+  <section class="container section" id="pricing">
+    <h2 class="section-title" data-t="pricingTitle">خطط الاشتراك</h2><p class="section-sub" data-t="pricingSub">ابدأ مجانًا</p>
+    <div class="pricing">
+      <article class="card price-card"><h3 data-t="freePlan">مجاني</h3><div class="amt">0 <small data-t="sar">ر.س</small></div><ul><li data-t="fiveDaily">5 طلبات يوميًا</li><li data-t="historyFeature">سجل الطلبات</li><li data-t="basicSupport">دعم أساسي</li></ul><button class="btn ghost block" id="freeSignup" data-t="startNow">ابدأ الآن</button></article>
+      <article class="card price-card pro"><h3>⭐ Pro</h3><div class="amt">9 <small data-t="perMonth">ر.س / شهريًا</small></div><ul><li data-t="moreQuota">حد استخدام أعلى حسب الخطة</li><li data-t="priority">أولوية الدعم</li><li data-t="early">ميزات إضافية</li></ul><button class="btn gold block" id="proSignup" data-t="subscribe">اشترك</button></article>
+    </div>
+  </section>
+
+  <section class="container section" id="faq">
+    <h2 class="section-title" data-t="faqTitle">الأسئلة الشائعة</h2><p class="section-sub" data-t="faqSub">إجابات سريعة</p>
+    <div class="card">
+      <div class="faq-item"><div class="faq-q"><span data-t="q1">هل الخدمة مجانية؟</span><span>▾</span></div><div class="faq-a" data-t="a1">تتوفر خطة مجانية بحد يومي يحدده الخادم.</div></div>
+      <div class="faq-item"><div class="faq-q"><span data-t="q2">هل كل الروابط تعمل؟</span><span>▾</span></div><div class="faq-a" data-t="a2">يعتمد ذلك على دعم الخادم للمنصة وإتاحة المحتوى.</div></div>
+      <div class="faq-item"><div class="faq-q"><span data-t="q3">هل أحتاج تفعيل البريد؟</span><span>▾</span></div><div class="faq-a" data-t="a3">نعم، إذا كان التحقق من البريد مفعّلًا في Firebase.</div></div>
+    </div>
+  </section>
+  <footer><p><a id="termsLink" data-t="terms">شروط الاستخدام</a> · <a id="privacyLink" data-t="privacyPolicy">سياسة الخصوصية</a></p><p style="margin-top:10px">© 2026 DLX</p></footer>
+</main>
+
+<section id="dashboard" class="container">
+  <header class="topbar"><div class="dash-logo">DLX</div><div class="user-info"><div class="avatar" id="avatar">؟</div><div><div class="email" id="userEmail">...</div><span class="badge" id="planBadge">FREE</span></div></div><button class="btn ghost" id="logoutBtn" data-t="logout">خروج</button></header>
+  <div class="stat-row">
+    <div class="card stat"><div class="num" id="quotaStat">—</div><div class="lbl" data-t="remaining">المتبقي اليوم</div></div>
+    <div class="card stat"><div class="num" id="totalStat">—</div><div class="lbl" data-t="total">الإجمالي</div></div>
+    <div class="card stat"><div class="num" id="planStat">—</div><div class="lbl" data-t="plan">الخطة</div></div>
+  </div>
+  <article class="card">
+    <h3 style="color:var(--primary);margin-bottom:13px" data-t="downloadTitle">🎯 تنزيل محتوى</h3>
+    <div class="dl-row"><input class="field" id="linkInput" type="url" inputmode="url" placeholder="الصق رابط المحتوى هنا..." aria-label="رابط المحتوى"><button class="btn" id="downloadBtn" data-t="download">تحميل</button></div>
+    <div class="chips" id="platformChips">
+      <button class="chip" type="button">🎵 TikTok</button><button class="chip" type="button">📷 Instagram</button><button class="chip" type="button">▶️ YouTube</button><button class="chip" type="button">𝕏 X</button><button class="chip" type="button">👥 Facebook</button><button class="chip" type="button">👻 Snapchat</button>
+    </div>
+    <p style="color:var(--muted);font-size:12px;margin-top:12px" data-t="rightsNote">استخدم الخدمة للمحتوى الذي تملك حق تنزيله فقط.</p>
+  </article>
+  <article class="card hidden" id="upgradeCard" style="margin-top:14px"><h3 style="color:var(--accent);margin-bottom:8px">⭐ Pro</h3><p style="color:var(--muted);margin-bottom:12px" data-t="upgradeText">ارفع حد الاستخدام عبر الاشتراك.</p><button class="btn gold" id="upgradeBtn" data-t="upgrade">ترقية الخطة</button></article>
+  <article class="card" style="margin-top:14px"><h3 style="color:var(--primary)" data-t="historyTitle">📜 سجل الطلبات</h3><div id="historyList" class="empty" data-t="noHistory">لا يوجد سجل بعد</div></article>
+  <article class="card hidden" id="adminPanel" style="margin-top:14px"><h3 style="color:var(--secondary)" data-t="adminTitle">👑 لوحة الإدارة</h3><div class="admin-grid"><div class="admin-card"><strong id="adminTotal">—</strong><span data-t="users">المستخدمون</span></div><div class="admin-card"><strong id="adminPro">—</strong><span>Pro/Admin</span></div><div class="admin-card"><strong id="adminFree">—</strong><span data-t="freeUsers">مجاني</span></div></div><div id="adminUsers"></div></article>
+</section>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-label="تسجيل الحساب">
+  <div class="modal-box"><button class="modal-close" id="closeAuth" aria-label="إغلاق">×</button><div class="logo" style="text-align:center">DLX</div>
+    <div class="tabs"><button class="tab active" id="loginTab" data-t="login">دخول</button><button class="tab" id="signupTab" data-t="signup">حساب جديد</button></div>
+    <form id="authForm"><input class="field" id="emailInput" type="email" autocomplete="email" required placeholder="البريد الإلكتروني"><input class="field" id="passwordInput" type="password" autocomplete="current-password" minlength="6" required placeholder="كلمة المرور (6 أحرف على الأقل)"><button class="btn block" id="authSubmit" type="submit" data-t="login">دخول</button></form>
+    <div class="helper"><span class="text-link" id="forgotPassword" data-t="forgot">نسيت كلمة المرور؟</span></div>
+  </div>
+</div>
+
+<div class="modal" id="legalModal"><div class="modal-box legal-box"><button class="modal-close" id="closeLegal">×</button><div id="legalContent"></div></div></div>
+
+<!-- Firebase compat SDK. Keep your project's public web config here. -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+'use strict';
+
+/* إعدادات الواجهة */
+const CONFIG = {
+  firebase: {
+    apiKey: "AIzaSyC7H7KjQ8YR9w9BwA81zHFKGVOuI_1TF00",
+    authDomain: "dlx-site.firebaseapp.com",
+    projectId: "dlx-site",
+    storageBucket: "dlx-site.firebasestorage.app",
+    messagingSenderId: "180324992877",
+    appId: "1:180324992877:web:c4f7dc5bafe4525d3f3c64"
+  },
+  adminEmail: "turkihamad15243@gmail.com",
+  freeDailyLimit: 5,
+  /* ضع هنا مسار خادمك أنت، وليس مفتاح Cobalt أو أي مفتاح سري.
+     يجب أن يستقبل POST JSON { "url": "..." } ويرجع JSON { "url": "رابط_النتيجة" } */
+  downloadEndpoint: "/api/download",
+  paymentUrl: ""
+};
+
+const I18N = {
+  ar:{
+    navFeatures:"المميزات",navPricing:"الأسعار",navFaq:"الأسئلة",login:"تسجيل الدخول",heroTitle:'حمّل أي فيديو من <span class="grad">كل المنصات</span> بضغطة واحدة',heroDesc:"أداة سهلة لتنزيل المحتوى المتاح للعامة من المنصات المدعومة، مع تجربة بسيطة وسريعة.",startFree:"ابدأ مجانًا 🚀",explore:"اكتشف المميزات",
+    featuresTitle:"لماذا DLX؟",featuresSub:"كل ما تحتاجه في مكان واحد",fast:"تجربة سريعة",fastDesc:"واجهة واضحة وخطوات بسيطة.",platforms:"منصات متعددة",platformsDesc:"اختر المنصة والصق رابط المحتوى.",privacy:"خصوصية أفضل",privacyDesc:"لا تضع كلمات مرور حساباتك الاجتماعية في الموقع.",mobile:"مناسب للجوال",mobileDesc:"تصميم متجاوب مع الشاشات الصغيرة.",free:"خطة مجانية",freeDesc:"خمسة طلبات يوميًا حسب إعدادات الخادم.",dashboard:"لوحة تحكم",dashboardDesc:"تابع استخدامك وسجل طلباتك.",
+    howTitle:"كيف يعمل؟",howSub:"ثلاث خطوات",step1:"أنشئ حسابك",step1Desc:"سجّل ببريدك الإلكتروني وفعّل الحساب.",step2:"الصق الرابط",step2Desc:"استخدم رابطًا عامًا تملك حق استخدامه.",step3:"ابدأ الطلب",step3Desc:"يعالج الخادم الرابط إذا كانت المنصة مدعومة.",
+    pricingTitle:"خطط الاشتراك",pricingSub:"ابدأ مجانًا",freePlan:"مجاني",sar:"ر.س",fiveDaily:"5 طلبات يوميًا",historyFeature:"سجل الطلبات",basicSupport:"دعم أساسي",startNow:"ابدأ الآن",perMonth:"ر.س / شهريًا",moreQuota:"حد استخدام أعلى حسب الخطة",priority:"أولوية الدعم",early:"ميزات إضافية",subscribe:"اشترك",
+    faqTitle:"الأسئلة الشائعة",faqSub:"إجابات سريعة",q1:"هل الخدمة مجانية؟",a1:"تتوفر خطة مجانية بحد يومي يحدده الخادم.",q2:"هل كل الروابط تعمل؟",a2:"يعتمد ذلك على دعم الخادم للمنصة وإتاحة المحتوى.",q3:"هل أحتاج تفعيل البريد؟",a3:"نعم، إذا كان التحقق من البريد مفعّلًا في Firebase.",
     terms:"شروط الاستخدام",privacyPolicy:"سياسة الخصوصية",logout:"خروج",remaining:"المتبقي اليوم",total:"الإجمالي",plan:"الخطة",downloadTitle:"🎯 تنزيل محتوى",downloap;max-width:160px}
 .dash-logo{font-size:26px;font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,var(--primary),var(--secondary));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
